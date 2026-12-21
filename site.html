@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Мій сайт</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      margin-left: 16px;
+    }
+    nav a:hover { color: var(--accent); }
+    main { max-width: 960px; margin: 0 auto; padding: 24px 20px 64px; }
+    .hero {
+      background: var(--card);
+      padding: 36px;
+      border-radius: 16px;
+      margin-bottom: 24px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      padding: 20px;
+      border-radius: 12px;
+    }
+    form {
+      display: grid;
+      gap: 12px;
+      background: var(--card);
+      padding: 24px;
+      border-radius: 12px;
+      margin-top: 24px;
+    }
+    input, textarea, button {
+      font: inherit;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #334155;
+      background: #0f172a;
+      color: var(--text);
+    }
+    button {
+      background: var(--accent);
+      color: #0f172a;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Мій проєкт</strong>
+    <nav>
+      <a href="#about">Про сайт</a>
+      <a href="#contact">Контакти</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="about">
+      <h1>Привіт! Це мій перший сайт</h1>
+      <p>Простий адаптивний шаблон із картками та формою зворотного зв'язку.</p>
+    </section>
+    <section class="grid">
+      <article class="card">
+        <h2>Розділ 1</h2>
+        <p>Короткий опис проєкту, навичок або послуг.</p>
+      </article>
+      <article class="card">
+        <h2>Розділ 2</h2>
+        <p>Додайте скріншоти, посилання чи результати роботи.</p>
+      </article>
+    </section>
+    <form id="contact" onsubmit="event.preventDefault(); alert('Повідомлення підготовлено (підключіть бекенд або сервіс форм).');">
+      <h2>Зв'язатися</h2>
+      <input type="text" name="name" placeholder="Ваше ім'я" required />
+      <input type="email" name="email" placeholder="Email" required />
+      <textarea name="message" rows="4" placeholder="Повідомлення" required></textarea>
+      <button type="submit">Надіслати</button>
+    </form>
+  </main>
+</body>
+</html>
